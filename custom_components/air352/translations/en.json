@@ -60,8 +60,12 @@
       }
     },
     "sensor": {
-      "surpluswater": { "name": "Main Tank Water Level" },
-      "extendedwater": { "name": "Extension Tank Water Level" }
+      "surpluswater": {
+        "name": "Main Tank Water Level"
+      },
+      "extendedwater": {
+        "name": "Extension Tank Water Level"
+      }
     },
     "fan": {
       "air_purifier": {
@@ -74,6 +78,11 @@
             }
           }
         }
+      }
+    },
+    "binary_sensor": {
+      "water_shortage": {
+        "name": "Water Shortage"
       }
     }
   }

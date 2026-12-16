@@ -60,22 +60,54 @@
       }
     },
     "sensor": {
-      "surpluswater": { "name": "主水箱剩余水量" },
-      "extendedwater": { "name": "增程水箱剩余水量" },
-      "pm25": { "name": "PM2.5" },
-      "tvoc": { "name": "TVOC" },
-      "hcho": { "name": "甲醛" },
-      "co2": { "name": "二氧化碳" },
-      "currenttemperature": { "name": "温度" },
-      "relativehumidity": { "name": "湿度" },
-      "filterlifetimepercent_1": { "name": "滤芯1寿命" },
-      "filterlifetimepercent_2": { "name": "滤芯2寿命" },
-      "filterlifetimepercent_3": { "name": "滤芯3寿命" },
-      "finishedwatertds": { "name": "出水TDS" },
-      "rawwatertds": { "name": "进水TDS" },
-      "watertemperature": { "name": "水温" },
-      "totalpurewater": { "name": "累计净水量" },
-      "wifi_rssi": { "name": "WiFi信号" }
+      "surpluswater": {
+        "name": "主水箱剩余水量"
+      },
+      "extendedwater": {
+        "name": "增程水箱剩余水量"
+      },
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "tvoc": {
+        "name": "TVOC"
+      },
+      "hcho": {
+        "name": "甲醛"
+      },
+      "co2": {
+        "name": "二氧化碳"
+      },
+      "currenttemperature": {
+        "name": "温度"
+      },
+      "relativehumidity": {
+        "name": "湿度"
+      },
+      "filterlifetimepercent_1": {
+        "name": "滤芯1寿命"
+      },
+      "filterlifetimepercent_2": {
+        "name": "滤芯2寿命"
+      },
+      "filterlifetimepercent_3": {
+        "name": "滤芯3寿命"
+      },
+      "finishedwatertds": {
+        "name": "出水TDS"
+      },
+      "rawwatertds": {
+        "name": "进水TDS"
+      },
+      "watertemperature": {
+        "name": "水温"
+      },
+      "totalpurewater": {
+        "name": "累计净水量"
+      },
+      "wifi_rssi": {
+        "name": "WiFi信号"
+      }
     },
     "fan": {
       "air_purifier": {
@@ -91,11 +123,26 @@
       }
     },
     "switch": {
-      "powerswitch": { "name": "电源" },
-      "childlockswitch": { "name": "童锁" },
-      "screenswitch": { "name": "屏幕" },
-      "ionsswitch": { "name": "负离子" },
-      "smartmodeswitch": { "name": "智能模式" }
+      "powerswitch": {
+        "name": "电源"
+      },
+      "childlockswitch": {
+        "name": "童锁"
+      },
+      "screenswitch": {
+        "name": "屏幕"
+      },
+      "ionsswitch": {
+        "name": "负离子"
+      },
+      "smartmodeswitch": {
+        "name": "智能模式"
+      }
+    },
+    "binary_sensor": {
+      "water_shortage": {
+        "name": "水箱缺水"
+      }
     }
   }
 }

@@ -60,8 +60,17 @@
       }
     },
     "sensor": {
-      "surpluswater": { "name": "Main Tank Water Level" },
-      "extendedwater": { "name": "Extension Tank Water Level" }
+      "surpluswater": {
+        "name": "Main Tank Water Level"
+      },
+      "extendedwater": {
+        "name": "Extension Tank Water Level"
+      }
+    },
+    "binary_sensor": {
+      "water_shortage": {
+        "name": "Water Shortage"
+      }
     }
   }
 }
